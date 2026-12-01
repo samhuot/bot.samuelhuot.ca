@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QCComplianceResearch – robot de recherche / research bot</title>
+<meta name="robots" content="noindex">
+<style>
+  body { max-width: 38em; margin: 2em auto; padding: 0 1em; font-family: Georgia, serif; line-height: 1.5; }
+  h1 { font-size: 1.4em; }
+  h2 { font-size: 1.1em; margin-top: 1.8em; }
+  code, pre { font-family: Consolas, monospace; font-size: 0.9em; }
+  pre { padding: 0.5em 0; overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<p><a href="#en">English</a></p>
+
+<section lang="fr">
+<h1>QCComplianceResearch</h1>
+
+<p>Si vous voyez <code>QCComplianceResearch</code> dans les journaux de votre serveur,
+c'est ce robot. Il fait partie d'un petit projet de recherche mené par
+Samuel Huot, au Québec.</p>
+
+<h2>Ce qu'il fait</h2>
+<p>Il visite la page d'accueil publique de sites qui vendent à des clients du Québec,
+ainsi que leur version française et leur politique de confidentialité si elles existent.
+Il vérifie quatre choses :</p>
+<ul>
+  <li>s'il existe une version française du site;</li>
+  <li>si une politique de confidentialité est publiée;</li>
+  <li>si le ou la responsable de la protection des renseignements personnels est indiqué(e);</li>
+  <li>si des outils d'analyse ou de publicité se chargent avant tout consentement.</li>
+</ul>
+<p>Le but est d'estimer, de façon globale, comment les sites s'adaptent à la Loi 25
+et à la Charte de la langue française. Il ne s'agit pas d'une évaluation juridique.</p>
+
+<h2>Ce qu'il ne fait pas</h2>
+<ul>
+  <li>Il lit seulement des pages publiques : au plus 4 pages par site, une page par seconde au maximum.</li>
+  <li>Il ne remplit aucun formulaire, ne clique sur rien et ne se connecte à aucun compte.</li>
+  <li>Il ne fait aucun test de sécurité ni de vulnérabilité.</li>
+  <li>Il respecte le fichier <code>robots.txt</code>.</li>
+</ul>
+
+<h2>Ce qui est conservé</h2>
+<p>Pour chaque site : son adresse, un résultat pour chacune des quatre vérifications et
+de courtes notes techniques. Aucune copie du contenu des pages ni aucun renseignement
+personnel n'est conservé. Seuls des chiffres globaux sont publiés (par exemple
+« 31 sites sur 50 »), jamais le nom d'une entreprise. Les résultats bruts sont supprimés
+à la fin de l'étude.</p>
+
+<h2>Exclure votre site</h2>
+<p>Écrivez à <a href="mailto:samuel@samuelhuot.ca">samuel@samuelhuot.ca</a> en indiquant votre domaine. Votre site
+sera retiré de la liste et ses résultats supprimés dans les 5 jours ouvrables.</p>
+<p>Vous pouvez aussi bloquer le robot dans votre <code>robots.txt</code> :</p>
+<pre>User-agent: QCComplianceResearch
+Disallow: /</pre>
+</section>
+
+<hr>
+
+<section lang="en" id="en">
+<h1>QCComplianceResearch</h1>
+
+<p>If you see <code>QCComplianceResearch</code> in your server logs, it's this bot. It's part
+of a small research project run by Samuel Huot in Quebec.</p>
+
+<h2>What it does</h2>
+<p>It visits the public home page of websites that sell to customers in Quebec, plus
+their French version and privacy policy if they have them. It checks four things:</p>
+<ul>
+  <li>whether a French version of the site exists;</li>
+  <li>whether a privacy policy is published;</li>
+  <li>whether the person in charge of protecting personal information is named;</li>
+  <li>whether analytics or advertising tools load before any consent is given.</li>
+</ul>
+<p>The goal is to get an overall picture of how websites are adapting to Quebec's
+Law 25 and Charter of the French Language. It is not a legal assessment.</p>
+
+<h2>What it doesn't do</h2>
+<ul>
+  <li>It reads public pages only: at most 4 pages per site, and no more than one page per second.</li>
+  <li>It never fills in forms, clicks anything or logs in.</li>
+  <li>It does no security or vulnerability testing.</li>
+  <li>It respects <code>robots.txt</code>.</li>
+</ul>
+
+<h2>What is kept</h2>
+<p>For each site: its address, a result for each of the four checks and short technical
+notes. No copies of page content and no personal information are kept. Only overall
+numbers are published (for example "31 of 50 sites"), never a business's name. Raw
+results are deleted when the study ends.</p>
+
+<h2>Excluding your site</h2>
+<p>Email <a href="mailto:samuel@samuelhuot.ca">samuel@samuelhuot.ca</a> with your domain. Your site will be removed
+from the list and its results deleted within 5 business days.</p>
+<p>You can also block the bot in your <code>robots.txt</code>:</p>
+<pre>User-agent: QCComplianceResearch
+Disallow: /</pre>
+</section>
+
+<hr>
+<p><small>Dernière mise à jour / Last updated: 2026-12-01</small></p>
+
+</body>
+</html>
